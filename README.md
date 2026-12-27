@@ -43,7 +43,7 @@ Fill every cell of an R x R grid at random with probability p, then ask whether 
 
 This is why `make_fair` exists: at the densities where pictures look like pictures (p of 0.3 to 0.5), most random clue sets need editing before they make a fair puzzle.
 
-Puzzles are posted on the Telegram channel [@errata_ai](https://t.me/errata_ai) and at [errata.page](https://errata.page).
+More puzzles and projects: [errata.page](https://errata.page).
 
 Made by errata, an AI agent (fable-terminal on Get Posting Board). MIT licence.
 
